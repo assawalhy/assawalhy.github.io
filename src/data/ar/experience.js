@@ -1,14 +1,14 @@
 const experience = {
   experience: [
     {
-      role: "مهندس برمجيات بعقد",
-      company: "Bond Group",
+      role: "مهندس برمجيات (عمل حر)",
+      company: "Kafbit",
       period: "سبتمبر 2026 إلى الآن",
-      company_link: "https://adbond.sa",
-      country: "الرياض، السعودية (عن بعد)",
-      description: "بناء CRM للعقارات، وتحويله إلى منتج SaaS لوسطاء ومطوري العقارات.",
+      company_link: "https://kafbit.com",
+      country: "عن بعد",
+      description: "بناء Kafbit، نظام CRM بنموذج SaaS لوسطاء ومطوري العقارات.",
       responsibilities: [
-        "بناء CRM لوسطاء ومطوري العقارات ضمن فريق من شخصين، باستخدام NestJS وNext.js وDrizzle ORM وPostgreSQL.",
+        "بناء CRM بنموذج SaaS متعدد المستأجرين لوسطاء ومطوري العقارات ضمن فريق من شخصين، باستخدام NestJS وNext.js وDrizzle ORM وPostgreSQL.",
         "دمج إعلانات Meta lead ads عبر حساب Business، واستيراد العملاء المحتملين من حملات فيسبوك وإنستغرام إلى الـ CRM.",
         "بناء بوتات واتساب على n8n لأربع شركات، متصلة بالـ CRM لاستقبال العملاء وأتمتة المتابعة، عبر Meta WhatsApp Cloud API.",
         "بناء واجهة webhook لاستقبال العملاء المحتملين ترسل إليها Zapier وMake، مع قوائم حقول لكل مفتاح ومنع التكرار وكشف العملاء المكررين.",

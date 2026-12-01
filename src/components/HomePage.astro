@@ -26,7 +26,7 @@ const experience = experienceData.default.experience || [];
 const blogs = blogsData.default.blogs || [];
 const seminars = seminarsData.default.seminars || [];
 
-const bondExtra = isAr
+const kafbitExtra = isAr
   ? ' يعمل في الإنتاج وعالج حوالي 1000 عميل محتمل.'
   : ' In production, around 1,000 leads processed.';
 
@@ -35,7 +35,7 @@ const timeline = [
     when: item.period,
     role: item.role,
     org: item.company,
-    description: item.company === 'Bond Group' ? `${item.description}${bondExtra}` : item.description,
+    description: item.company === 'Kafbit' ? `${item.description}${kafbitExtra}` : item.description,
     past: index > 0,
   })),
   ...voluntary.map((item: any) => ({
@@ -71,7 +71,7 @@ const copy = isAr
         { key: 'quality', title: 'أخطاء أقل', detail: 'اختبارات حول الكود، بتغطية اختبارات وحدات تقارب 80% في Taager.' },
         { key: 'scale', title: 'قابلية التوسع', detail: 'خدمات على Docker وKubernetes، مع مراقبة عبر Datadog.' },
         { key: 'ui/ux', title: 'واجهة وتجربة استخدام جيدة', detail: 'تصميم في Figma، وبناء بـ React وNext.js.' },
-        { key: 'delivery', title: 'تسليم سريع', detail: 'نظام CRM يعمل في الإنتاج، بناه فريق من شخصين في Bond Group.' },
+        { key: 'delivery', title: 'تسليم سريع', detail: 'نظام CRM يعمل في الإنتاج، بناه فريق من شخصين في Kafbit.' },
       ],
     }
   : {
@@ -97,7 +97,7 @@ const copy = isAr
         { key: 'quality', title: 'Fewer errors', detail: 'Tests around the code, with about 80% unit coverage at Taager.' },
         { key: 'scale', title: 'Scalable', detail: 'Services in Docker and Kubernetes, with monitoring in Datadog.' },
         { key: 'ui/ux', title: 'Good UI and UX', detail: 'Designed in Figma, built in React and Next.js.' },
-        { key: 'delivery', title: 'Fast delivery', detail: 'A production CRM shipped by a two-person team at Bond Group.' },
+        { key: 'delivery', title: 'Fast delivery', detail: 'A production CRM shipped by a two-person team at Kafbit.' },
       ],
     };
 ---

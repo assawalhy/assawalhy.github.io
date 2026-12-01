@@ -1,14 +1,14 @@
 const experience = {
   experience: [
     {
-      role: "Contract Software Engineer",
-      company: "Bond Group",
+      role: "Software Engineer (Self-employed)",
+      company: "Kafbit",
       period: "Sep 2026 to Present",
-      company_link: "https://adbond.sa",
-      country: "Riyadh, KSA (Remote)",
-      description: "Building a real estate CRM, and converting it into a SaaS product for brokers and developers.",
+      company_link: "https://kafbit.com",
+      country: "Remote",
+      description: "Building Kafbit, a SaaS CRM for real estate brokers and developers.",
       responsibilities: [
-        "Building a CRM for real estate brokers and developers as part of a two person team, with NestJS services, a Next.js front end, Drizzle ORM and PostgreSQL.",
+        "Building a multi-tenant SaaS CRM for real estate brokers and developers as part of a two person team, with NestJS services, a Next.js front end, Drizzle ORM and PostgreSQL.",
         "Integrated Meta lead ads through the Business account, importing Facebook and Instagram campaign leads into the CRM.",
         "Built WhatsApp bots on n8n for four companies, connected to the CRM for lead capture and follow up automation, through the Meta WhatsApp Cloud API.",
         "Built the webhook lead intake API that Zapier and Make post to, with per-key field lists, idempotency and duplicate detection.",
