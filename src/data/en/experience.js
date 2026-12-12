@@ -1,22 +1,23 @@
 const experience = {
   experience: [
     {
-      role: "Contract Software Engineer",
-      company: "Bond Group",
+      role: "Software Engineer",
+      company: "Kafbit",
       period: "Sep 2026 to Present",
-      company_link: "https://adbond.sa",
-      country: "Riyadh, KSA (Remote)",
-      description: "Building a real estate CRM, and converting it into a SaaS product for brokers and developers.",
+      company_link: "https://kafbit.com",
+      country: "Cairo, Egypt (Remote)",
+      description: "Kafbit builds software, automation and AI solutions for businesses in Saudi Arabia and Egypt, Arabic first. Building its main product, Kafbit CRM, in production for Bond Group.",
       responsibilities: [
-        "Building a CRM for real estate brokers and developers as part of a two person team, with NestJS services, a Next.js front end, Drizzle ORM and PostgreSQL.",
-        "Integrated Meta lead ads through the Business account, importing Facebook and Instagram campaign leads into the CRM.",
-        "Built WhatsApp bots on n8n for four companies, connected to the CRM for lead capture and follow up automation, through the Meta WhatsApp Cloud API.",
-        "Built the webhook lead intake API that Zapier and Make post to, with per-key field lists, idempotency and duplicate detection.",
-        "Sends OTP codes over the Meta WhatsApp Cloud API.",
-        "Connected viewing bookings to Google Calendar, and automated the follow up steps around them.",
-        "The system is in production and has processed around 1,000 leads."
+        "Building Kafbit CRM for real estate developers and marketing companies with NestJS services, a Next.js front end, Drizzle ORM and PostgreSQL, in production at Bond Group and handling thousands of leads.",
+        "Collects leads from Meta ads, WhatsApp, Excel, Zapier, website forms and an API into one record per lead, and merges duplicates.",
+        "Sales pipeline from the first ad to the signed contract, with each lead matched to the right property units.",
+        "Creates quotes and contracts as PDF from each company's own templates.",
+        "Role based permissions, reports, and export to Excel or PDF.",
+        "WhatsApp bots on n8n for lead capture and follow up, OTP codes over the Meta WhatsApp Cloud API, and viewing bookings in Google Calendar.",
+        "Working on Irsim, an open source tool that keeps design boards in the repository next to the code. The team comments on a board, the AI coding agent updates it, then builds the screen after approval. Works with Claude Code, Codex, OpenCode and more.",
+        "Kafbit also builds custom software, AI assistants, and integrations with WhatsApp, Meta and Zapier."
       ],
-      technologies: ["TypeScript", "NestJS", "Next.js", "Drizzle ORM", "PostgreSQL", "n8n", "Zapier", "Make.com", "Meta Lead Ads", "WhatsApp Cloud API", "WhatsApp Bots", "Google Calendar"]
+      technologies: ["TypeScript", "NestJS", "Next.js", "Drizzle ORM", "PostgreSQL", "n8n", "Zapier", "Meta Lead Ads", "WhatsApp Cloud API", "WhatsApp Bots", "Google Calendar"]
     },
     {
       role: "Backend Intern",

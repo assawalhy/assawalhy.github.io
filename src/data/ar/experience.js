@@ -1,22 +1,23 @@
 const experience = {
   experience: [
     {
-      role: "مهندس برمجيات بعقد",
-      company: "Bond Group",
+      role: "مهندس برمجيات",
+      company: "Kafbit",
       period: "سبتمبر 2026 إلى الآن",
-      company_link: "https://adbond.sa",
-      country: "الرياض، السعودية (عن بعد)",
-      description: "بناء CRM للعقارات، وتحويله إلى منتج SaaS لوسطاء ومطوري العقارات.",
+      company_link: "https://kafbit.com",
+      country: "القاهرة، مصر (عن بعد)",
+      description: "تبني Kafbit برمجيات وأتمتة وحلولا بالذكاء الاصطناعي للشركات في السعودية ومصر، بالعربية أولا. أبني منتجها الرئيسي Kafbit CRM، ويعمل في الإنتاج لدى Bond Group.",
       responsibilities: [
-        "بناء CRM لوسطاء ومطوري العقارات ضمن فريق من شخصين، باستخدام NestJS وNext.js وDrizzle ORM وPostgreSQL.",
-        "دمج إعلانات Meta lead ads عبر حساب Business، واستيراد العملاء المحتملين من حملات فيسبوك وإنستغرام إلى الـ CRM.",
-        "بناء بوتات واتساب على n8n لأربع شركات، متصلة بالـ CRM لاستقبال العملاء وأتمتة المتابعة، عبر Meta WhatsApp Cloud API.",
-        "بناء واجهة webhook لاستقبال العملاء المحتملين ترسل إليها Zapier وMake، مع قوائم حقول لكل مفتاح ومنع التكرار وكشف العملاء المكررين.",
-        "إرسال أكواد OTP عبر Meta WhatsApp Cloud API.",
-        "ربط حجوزات المعاينة بـ Google Calendar، وأتمتة خطوات المتابعة حولها.",
-        "النظام يعمل في الإنتاج وعالج حوالي 1000 عميل محتمل."
+        "بناء Kafbit CRM لمطوري العقارات وشركات التسويق باستخدام NestJS وNext.js وDrizzle ORM وPostgreSQL، ويعمل في الإنتاج لدى Bond Group وتعامل مع آلاف العملاء المحتملين.",
+        "جمع العملاء المحتملين من إعلانات Meta وواتساب وExcel وZapier ونماذج المواقع وواجهة API في سجل واحد لكل عميل، مع دمج المكرر.",
+        "مسار مبيعات من أول إعلان حتى توقيع العقد، مع مطابقة كل عميل مع الوحدات العقارية المناسبة.",
+        "إنشاء عروض الأسعار والعقود بصيغة PDF من قوالب كل شركة.",
+        "صلاحيات حسب الدور، وتقارير، وتصدير إلى Excel أو PDF.",
+        "بوتات واتساب على n8n لاستقبال العملاء والمتابعة، وأكواد OTP عبر Meta WhatsApp Cloud API، وحجوزات المعاينة في Google Calendar.",
+        "العمل على Irsim، أداة مفتوحة المصدر تحفظ لوحات التصميم في المستودع بجانب الكود. يعلق الفريق على اللوحة، ويحدثها وكيل البرمجة بالذكاء الاصطناعي، ثم يبني الشاشة بعد الموافقة. تعمل مع Claude Code وCodex وOpenCode وغيرها.",
+        "تبني Kafbit كذلك برمجيات مخصصة ومساعدين بالذكاء الاصطناعي وتكاملات مع واتساب وMeta وZapier."
       ],
-      technologies: ["TypeScript", "NestJS", "Next.js", "Drizzle ORM", "PostgreSQL", "n8n", "Zapier", "Make.com", "Meta Lead Ads", "WhatsApp Cloud API", "WhatsApp Bots", "Google Calendar"]
+      technologies: ["TypeScript", "NestJS", "Next.js", "Drizzle ORM", "PostgreSQL", "n8n", "Zapier", "Meta Lead Ads", "WhatsApp Cloud API", "WhatsApp Bots", "Google Calendar"]
     },
     {
       role: "متدرب تطوير الواجهات الخلفية",
