@@ -43,10 +43,10 @@ const projects = {
       title: "TDCO Projects Map",
       featured: true,
       order: 3,
-      description: "Bilingual (EN/AR) interactive map of TDCO's construction projects across all 13 Saudi regions, with region, city, and project navigation, POI layers, search, and shareable deep links.",
+      description: "Bilingual (EN/AR) interactive map of TDCO's construction projects, from an overview of Saudi Arabia's 13 regions to five city maps on Mapbox satellite tiles, with project details, place filters and shareable links.",
       image: "/images/projects/tdco-interactive-map.png",
       link: "https://tdco-interactive-map.pages.dev/",
-      tech: "Leaflet,MapLibre GL,Vanilla JS,Vite",
+      tech: "React 19,TypeScript,Vite,Tailwind CSS,Mapbox,Playwright",
       period: "Aug 2026",
       highlights: [
         "Moves from the kingdom overview to a city map and a single project, and keeps the view in the URL so a shared link opens the same place.",
@@ -54,7 +54,7 @@ const projects = {
         "Points of interest imported from OpenStreetMap and curated per city and category, each with a real Arabic name.",
         "Playwright end-to-end tests run in CI before every deploy to Cloudflare Pages."
       ],
-      story: "For TDCO (Technical Dimensions), I built an interactive map that turns a long list of construction project locations into a three-level experience: an overview of the kingdom, a region view with markers and a sidebar, and a project-focused detail state. A bilingual EN/AR layer (with full RTL support) and shareable URL state let users jump straight to a region or a single project. I handled a data pipeline sourcing points of interest from OpenStreetMap, plus search and POI toggles over a custom dark theme.",
+      story: "For TDCO (Technical Dimensions), I built an interactive map of 23 construction projects. It opens on an overview of Saudi Arabia and its 13 regions, drills into five city maps drawn from Mapbox satellite tiles, and opens a project in a sidebar with its images and, where there is one, a video. The Qurtuba project has an interactive viewer with floors and units. Arabic and English share one app with a full RTL layout, and the URL keeps the current view, so a shared link opens the same place. Points of interest come from OpenStreetMap, curated per city and category with real Arabic names, and a guide tour introduces the controls.",
       future_note: "The map data is regenerated from a documented pipeline, so adding or correcting project locations stays quick and reliable as TDCO's portfolio grows."
     },
     {

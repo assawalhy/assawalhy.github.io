@@ -29,8 +29,8 @@
     "Rasm",
     "Da7ee7 Bots",
     "TDCO Projects Map",
-    "Leaflet",
-    "MapLibre GL",
+    "Mapbox",
+    "TypeScript",
     "https://tdco-interactive-map.pages.dev/"
   ],
   "/ar/projects/": [
@@ -41,8 +41,8 @@
     "رسم (Rasm)",
     "Da7ee7 Bots",
     "خريطة مشاريع TDCO التفاعلية",
-    "Leaflet",
-    "MapLibre GL",
+    "Mapbox",
+    "TypeScript",
     "https://tdco-interactive-map.pages.dev/"
   ],
   "/en/blogs/": [
