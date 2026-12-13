@@ -1,7 +1,7 @@
 const seminars = {
   seminars: [
     {
-      title: "Meeting with Eng. Mohamed Shahboun and Eng. Muhammad Assawalhy on the projects (Al-Multaqa, Irsim)",
+      title: "Meeting with Eng. Mohamed Chahboun and Eng. Muhammad Assawalhy on the projects (Al-Multaqa, Irsim)",
       date: "December 3, 2026",
       image: "/images/seminar-mortakaz-irsim.webp",
       link: "https://www.mortakaz.com/events/6b0ff7c5bf18ed7c37450aee",
