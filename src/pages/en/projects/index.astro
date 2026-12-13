@@ -2,8 +2,9 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { t } from '../../../i18n';
 import projectsData from '../../../data/en/projects.js';
+import { orderedProjects } from '../../../data/projectOrder.js';
 
-const { projects } = projectsData;
+const projects = orderedProjects(projectsData.projects);
 ---
 
 <BaseLayout lang="en" dir="ltr" title={t('projectsTitle', 'en')} description="Projects and open source work by Muhammad Samir Assawalhy">
@@ -21,6 +22,11 @@ const { projects } = projectsData;
             <p class="faint mono" style="font-size:.75rem;margin-top:12px">{project.period}</p>
           )}
           <p class="muted" style="margin-top:8px">{project.description}</p>
+          {project.highlights?.length > 0 && (
+            <ul class="highlights">
+              {project.highlights.map((highlight) => <li>{highlight}</li>)}
+            </ul>
+          )}
           {project.story && <p>{project.story}</p>}
           {project.future_note && <p class="faint">{project.future_note}</p>}
           <div class="tags">
@@ -28,6 +34,11 @@ const { projects } = projectsData;
               <span>{tech.trim()}</span>
             ))}
           </div>
+          {project.talk && (
+            <p style="margin-top:12px">
+              <a class="link mono" href={project.talk.link} target="_blank" rel="noopener noreferrer">{project.talk.title}</a>
+            </p>
+          )}
           <a class="link mono" href={project.link} target="_blank" rel="noopener noreferrer">{t('learnMore', 'en')}</a>
         </article>
       ))}

@@ -7,7 +7,9 @@
     "Full-stack software engineer",
     "AI writes code. I deliver systems that hold up.",
     "ACPC Finalist",
-    "Muhammad Samir Assawalhy"
+    "Muhammad Samir Assawalhy",
+    "Irsim",
+    "Connectors for Claude Code, Codex, OpenCode, Pi and Command Code."
   ],
   "/ar/": [
     "المشاريع",
@@ -15,24 +17,32 @@
     "المدونة",
     "تواصل",
     "مهندس برمجيات متكامل",
-    "محمد سمير الصوالحي"
+    "محمد سمير الصوالحي",
+    "Irsim",
+    "موصلات لـ Claude Code وCodex وOpenCode وPi وCommand Code."
   ],
   "/en/projects/": [
+    "Irsim",
+    "https://github.com/kafbit/irsim",
+    "Mortakaz talk on Irsim, December 3, 2026",
     "Arabi.js",
     "Rasm",
     "Da7ee7 Bots",
     "TDCO Projects Map",
-    "Leaflet",
-    "MapLibre GL",
+    "Mapbox",
+    "TypeScript",
     "https://tdco-interactive-map.pages.dev/"
   ],
   "/ar/projects/": [
+    "Irsim",
+    "https://github.com/kafbit/irsim",
+    "لقاء مرتكز عن Irsim، 3 ديسمبر 2026",
     "Arabi.js",
     "رسم (Rasm)",
     "Da7ee7 Bots",
     "خريطة مشاريع TDCO التفاعلية",
-    "Leaflet",
-    "MapLibre GL",
+    "Mapbox",
+    "TypeScript",
     "https://tdco-interactive-map.pages.dev/"
   ],
   "/en/blogs/": [

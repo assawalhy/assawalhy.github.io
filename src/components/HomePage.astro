@@ -3,6 +3,7 @@ import type { Lang } from '../i18n';
 import { t } from '../i18n';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactForm from './ContactForm.astro';
+import { featuredProjects } from '../data/projectOrder.js';
 
 export interface Props {
   lang: Lang;
@@ -21,7 +22,7 @@ const seminarsData = await import(`../data/${lang}/seminars.js`);
 const author = authorData.default.author;
 const honors = authorData.default.honors || [];
 const voluntary = authorData.default.voluntary || [];
-const projects = projectsData.default.projects || [];
+const projects = featuredProjects(projectsData.default.projects || []);
 const experience = experienceData.default.experience || [];
 const blogs = blogsData.default.blogs || [];
 const seminars = seminarsData.default.seminars || [];
@@ -165,6 +166,11 @@ const copy = isAr
                   <a class="link" href={project.link} target="_blank" rel="noopener noreferrer">{project.title}</a>
                 </h3>
                 <p>{project.description}</p>
+                {project.highlights?.length > 0 && (
+                  <ul class="highlights">
+                    {project.highlights.map((highlight: string) => <li>{highlight}</li>)}
+                  </ul>
+                )}
                 <div class="tags">
                   {(project.tech || '').split(',').map((name: string) => <span>{name.trim()}</span>)}
                 </div>
