@@ -249,6 +249,18 @@ a {
   color: var(--faint);
 }
 
+.highlights {
+  margin-block: 6px;
+  padding-inline-start: 1.1rem;
+  list-style: disc;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.highlights > li + li {
+  margin-block-start: 2px;
+}
+
 .glyph-tl {
   list-style: none;
   margin: 0;
